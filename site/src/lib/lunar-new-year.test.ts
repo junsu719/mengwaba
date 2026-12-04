@@ -147,6 +147,11 @@ describe('各市內容限制', () => {
     expect(t).toContain('新興區最早 10:48 起、各點提早 5 小時');
     expect(t).toContain('鼓山區、左營區 10:00 起、提早 6 小時');
   });
+  it('高雄資源回收路線句標明限新興、鼓山、左營三區;不含宣傳圖卡那句', () => {
+    const t = all('kaohsiung');
+    expect(t).toContain('新興、鼓山、左營三區:除夕的資源回收依星期一、四路線;小年夜與初四晚間依星期二、五路線。');
+    expect(t).not.toMatch(/宣傳圖卡/);
+  });
   it('桃園註明不含復興區', () => {
     expect(all('taoyuan')).toContain('不含復興區');
   });
