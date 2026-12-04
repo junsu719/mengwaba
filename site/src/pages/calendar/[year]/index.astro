@@ -11,6 +11,7 @@ import {
   computeLeavePlans,
   type CalendarYearData,
 } from '../../../lib/calendar';
+import { overviewLinkText, PAGE_BASE } from '../../../lib/lunar-new-year';
 import IcsDownload from '../../../components/IcsDownload.astro';
 import IcsSubscribe from '../../../components/IcsSubscribe.astro';
 
@@ -107,6 +108,14 @@ const jsonLd = [
     這 {data.long_weekends.length} 個連假同一天,日本、新加坡是不是當地國定假日,以及外國放假、台灣要上班的日子:
     <a href={`/calendar/${data.year}/foreign/`}>{data.year} 年日本、新加坡國定假日對照</a>
   </p>
+
+  {
+    data.year === 2027 && (
+      <p>
+        春節垃圾車怎麼收:<a href={PAGE_BASE}>{overviewLinkText()}</a>
+      </p>
+    )
+  }
 
   <h2>行事曆下載</h2>
   <p>內容為當年度國定假日與補假日(不含純週末空白列):</p>

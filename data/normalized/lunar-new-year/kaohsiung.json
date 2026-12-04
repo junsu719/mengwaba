@@ -1,0 +1,111 @@
+{
+  "slug": "kaohsiung",
+  "name": "高雄市",
+  "year2027": {
+    "status": "unpublished",
+    "statusText": "官方尚未公布",
+    "checkedOn": "2026-12-04",
+    "officialUrl": "https://ksepb.kcg.gov.tw/Cleanup/springfestival",
+    "officialUrlLabel": "高雄市環保局「春節清運」頁",
+    "note": "預期 2027 年公告會出現在同一個網址。"
+  },
+  "year2026": {
+    "sources": [
+      {
+        "id": "s1",
+        "label": "高雄市環保局「春節清運」頁(各行政區分頁;新興、鼓山、左營三區)",
+        "url": "https://ksepb.kcg.gov.tw/Cleanup/springfestival",
+        "readOn": "2026-12-04",
+        "method": "Jun 以瀏覽器手動查閱(該網站 robots 禁止自動存取,不得程式抓取)",
+        "published": null
+      }
+    ],
+    "scopeNote": "依高雄市環保局 2026 年各區公告整理,各區細節不同,請至官方頁面選擇所在行政區。以下逐日安排為新興、鼓山、左營三區頁面一致的部分,其他行政區請以官方頁面為準。",
+    "days": [
+      {
+        "date": "2026-02-14",
+        "label": "小年夜前一天",
+        "summary": "正常",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-15",
+        "label": "小年夜",
+        "summary": "日間正常,晚間加強",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-16",
+        "label": "除夕",
+        "summary": "日間提早收運,原晚間時段停收",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-17",
+        "label": "初一",
+        "summary": "停止清運",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-18",
+        "label": "初二",
+        "summary": "停止清運",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-19",
+        "label": "初三",
+        "summary": "停止清運",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-20",
+        "label": "初四",
+        "summary": "日間正常,中午起加強清運,晚間正常",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-21",
+        "label": "初五",
+        "summary": "正常",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-22",
+        "label": "初六",
+        "summary": "日間正常,晚間停收",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-23",
+        "label": "初七",
+        "summary": "正常",
+        "sourceId": "s1"
+      }
+    ],
+    "extras": [
+      {
+        "title": "各區差異舉例(僅限所舉三區,不得推廣到其他行政區)",
+        "items": [
+          "除夕:新興區最早 10:48 起、各點提早 5 小時;鼓山區、左營區 10:00 起、提早 6 小時。",
+          "初四加強清運:新興區 12:00 起;鼓山區、左營區 11:30 起。"
+        ],
+        "sourceId": "s1"
+      },
+      {
+        "title": "資源回收路線",
+        "items": [
+          "除夕的資源回收依星期一、四路線;小年夜與初四晚間依星期二、五路線。"
+        ],
+        "sourceId": "s1"
+      },
+      {
+        "title": "初六的說法不一致",
+        "items": [
+          "全市宣傳圖卡寫初六「停收」,與各區頁面寫的「日間正常、晚間停收」不一致,本頁以各區頁面為準。"
+        ],
+        "sourceId": "s1"
+      }
+    ]
+  }
+}

@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { CALENDAR_YEARS, loadCalendarYear, longWeekendSlug, computeLeavePlans } from '../lib/calendar';
 import { getAllDeities } from '../lib/deities';
 import { GAMES } from '../lib/games';
+import { LNY_CITY_SLUGS, PAGE_BASE } from '../lib/lunar-new-year';
 
 /**
  * S1(2026-07-27 拍板):首頁與 /trash/ 這兩個純靜態頁面獨立成一份極小的 sitemap,
@@ -19,6 +20,8 @@ import { GAMES } from '../lib/games';
  *
  * 2026-09-25 新增 /games/ 遊戲專區:純靜態自包含頁面(不查 D1、不走垃圾車/行事曆/農民曆
  * 資料流程),遊戲清單來自 lib/games.ts 註冊表,同屬這份不查 D1 的靜態集合。
+ *
+ * 2026-12-04 新增 2027 春節垃圾車收運 5 頁(總覽 + 四市,全靜態,資料來自 data/normalized/lunar-new-year/)。
  */
 export const GET: APIRoute = ({ site }) => {
   const base = (site?.href ?? 'https://mengwaba.com/').replace(/\/$/, '');
@@ -37,6 +40,8 @@ export const GET: APIRoute = ({ site }) => {
   const urls = [
     `${base}/`,
     `${base}/trash/`,
+    `${base}${PAGE_BASE}`,
+    ...LNY_CITY_SLUGS.map((s) => `${base}${PAGE_BASE}${s}/`),
     `${base}/calendar/`,
     ...calendarUrls,
     `${base}/lunar/`,

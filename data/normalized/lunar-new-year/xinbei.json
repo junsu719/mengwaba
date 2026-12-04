@@ -1,0 +1,85 @@
+{
+  "slug": "xinbei",
+  "name": "新北市",
+  "year2027": {
+    "status": "unpublished",
+    "statusText": "官方尚未公布",
+    "checkedOn": "2026-12-04",
+    "officialUrl": "https://crd-rubbish.epd.ntpc.gov.tw/dispPageBox/Ntpcepd/NtpCp.aspx?ddsPageID=NTPEPD",
+    "officialUrlLabel": "新北市垃圾清運資訊查詢網「公告訊息」",
+    "note": "往年公告發布在這個列表。"
+  },
+  "year2026": {
+    "sources": [
+      {
+        "id": "s1",
+        "label": "新北市垃圾清運資訊查詢網「公告訊息」:新北市115年農曆春節垃圾清運相關問答",
+        "url": "https://crd-rubbish.epd.ntpc.gov.tw/dispPageBox/Ntpcepd/NtpCp.aspx?ddsPageID=NTPEPD&dbid=5470179184",
+        "readOn": "2026-12-04",
+        "method": "程式讀取公開網頁(robots.txt 無 Disallow)",
+        "published": null,
+        "license": "https://crd-rubbish.epd.ntpc.gov.tw/dispPageBox/Ntpcepd/NtpCp.aspx?ddsPageID=POLICY"
+      }
+    ],
+    "scopeNote": "新北的公告明確寫出「一般垃圾、資源回收物及廚餘」。各區定點收運站與時段另有附件,本頁不整理。",
+    "days": [
+      {
+        "date": "2026-02-15",
+        "label": "小年夜",
+        "summary": "加班收運",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-16",
+        "label": "除夕",
+        "summary": "提前自上午陸續開始收運垃圾,最晚收運至 18 時",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-17",
+        "label": "初一",
+        "summary": "停止循線收運,全市提供 70 處定點收運服務",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-18",
+        "label": "初二",
+        "summary": "停止循線收運,全市提供 70 處定點收運服務",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-19",
+        "label": "初三",
+        "summary": "停止循線收運,全市提供 70 處定點收運服務",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-20",
+        "label": "初四",
+        "summary": "恢復收運一般垃圾、資源回收物及廚餘",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-21",
+        "label": "初五",
+        "summary": "公告未提及",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-22",
+        "label": "初六",
+        "summary": "公告未提及",
+        "sourceId": "s1"
+      }
+    ],
+    "extras": [
+      {
+        "title": "定點收運",
+        "items": [
+          "初一至初三各區至少有 1 處定點,但非 24 小時都可丟垃圾,須依官方「定點收運」服務規劃表的時段。"
+        ],
+        "sourceId": "s1"
+      }
+    ]
+  }
+}

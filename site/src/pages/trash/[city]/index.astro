@@ -4,6 +4,7 @@ import SearchBox from '../../../components/SearchBox.astro';
 import { CITIES, groupByDistrict, type CityInfo } from '../../../lib/data';
 import { loadCityPoints } from '../../../lib/data-static';
 import { breadcrumbJsonLd } from '../../../lib/seo';
+import { entryLinkText, lnyCityPath, LNY_CITY_SLUGS, loadLnyCity } from '../../../lib/lunar-new-year';
 
 export function getStaticPaths() {
   return CITIES.map((city) => ({ params: { city: city.slug }, props: { city } }));
@@ -12,6 +13,7 @@ export function getStaticPaths() {
 const { city } = Astro.props as { city: CityInfo };
 const points = loadCityPoints(city.file);
 const districts = groupByDistrict(points);
+const lny = (LNY_CITY_SLUGS as readonly string[]).includes(city.slug) ? loadLnyCity(city.slug) : null;
 
 const jsonLd = [
   breadcrumbJsonLd([
@@ -32,6 +34,8 @@ const jsonLd = [
   <p>
     {city.name}共有 {districts.length} 個行政區、{points.length.toLocaleString('zh-Hant-TW')} 個垃圾車定點清運點資料。點選下方行政區,查看該區所有清運點與時刻總表。
   </p>
+
+  {lny && <p><a href={lnyCityPath(city.slug)}>{entryLinkText(lny)}</a></p>}
 
   <SearchBox indexUrl={`/trash/${city.slug}/search-index.json`} />
 

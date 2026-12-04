@@ -1,0 +1,84 @@
+{
+  "slug": "taichung",
+  "name": "臺中市",
+  "year2027": {
+    "status": "unpublished",
+    "statusText": "官方尚未公布",
+    "checkedOn": "2026-12-04",
+    "officialUrl": "https://www.epb.taichung.gov.tw/17075/Lpsimplelist",
+    "officialUrlLabel": "臺中市環保局「最新消息」列表",
+    "note": "往年公告發布在這個列表。"
+  },
+  "year2026": {
+    "sources": [
+      {
+        "id": "s1",
+        "label": "臺中市環保局「最新消息」:115年春節垃圾收運安排出爐 初一、初三採定時定點 初四恢復正常清運",
+        "url": "https://www.epb.taichung.gov.tw/3198939/post",
+        "readOn": "2026-12-04",
+        "method": "程式讀取公開網頁(robots.txt 全開放)",
+        "published": "2026-01-26"
+      }
+    ],
+    "scopeNote": "公告只寫「垃圾」收運,沒有分別說明資源回收與廚餘。各區定時定點的站點與時間另有各區 PDF,本頁不整理。",
+    "days": [
+      {
+        "date": "2026-02-15",
+        "label": "小年夜",
+        "summary": "加班進行沿街垃圾收運",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-16",
+        "label": "除夕",
+        "summary": "取消夜間沿線及定點收運,改為日間清運模式;收運時間較平時提早約 4 小時開始,持續清運至各路線完成為止",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-17",
+        "label": "初一",
+        "summary": "改採「定時定點收運」",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-18",
+        "label": "初二",
+        "summary": "停止垃圾收運(因清潔隊員例假日安排)",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-19",
+        "label": "初三",
+        "summary": "改採「定時定點收運」",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-20",
+        "label": "初四",
+        "summary": "大年初四起恢復正常清運",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-21",
+        "label": "初五",
+        "summary": "公告未提及",
+        "sourceId": "s1"
+      },
+      {
+        "date": "2026-02-22",
+        "label": "初六",
+        "summary": "停止垃圾收運(因清潔隊員例假日安排)",
+        "sourceId": "s1"
+      }
+    ],
+    "extras": [
+      {
+        "title": "定時定點收運",
+        "items": [
+          "初一、初三全市共設置 701 處定時定點垃圾收運站,每處停留時間約 5 至 30 分鐘。"
+        ],
+        "sourceId": "s1"
+      }
+    ]
+  }
+}
